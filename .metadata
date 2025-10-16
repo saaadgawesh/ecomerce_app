@@ -1,0 +1,30 @@
+version:
+  revision: "f60db0224b0e8c4cfd52a129b6ee070a205209cd"
+  channel: "stable"
+project_type: app
+migration:
+  platforms:
+    - platform: root
+      create_revision: f60db0224b0e8c4cfd52a129b6ee070a205209cd
+      base_revision: f60db0224b0e8c4cfd52a129b6ee070a205209cd
+    - platform: android
+      create_revision: f60db0224b0e8c4cfd52a129b6ee070a205209cd
+      base_revision: f60db0224b0e8c4cfd52a129b6ee070a205209cd
+    - platform: ios
+      create_revision: f60db0224b0e8c4cfd52a129b6ee070a205209cd
+      base_revision: f60db0224b0e8c4cfd52a129b6ee070a205209cd
+    - platform: linux
+      create_revision: f60db0224b0e8c4cfd52a129b6ee070a205209cd
+      base_revision: f60db0224b0e8c4cfd52a129b6ee070a205209cd
+    - platform: macos
+      create_revision: f60db0224b0e8c4cfd52a129b6ee070a205209cd
+      base_revision: f60db0224b0e8c4cfd52a129b6ee070a205209cd
+    - platform: web
+      create_revision: f60db0224b0e8c4cfd52a129b6ee070a205209cd
+      base_revision: f60db0224b0e8c4cfd52a129b6ee070a205209cd
+    - platform: windows
+      create_revision: f60db0224b0e8c4cfd52a129b6ee070a205209cd
+      base_revision: f60db0224b0e8c4cfd52a129b6ee070a205209cd
+  unmanaged_files:
+    - 'lib/main.dart'
+    - 'ios/Runner.xcodeproj/project.pbxproj'
